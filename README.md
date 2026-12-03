@@ -21,7 +21,8 @@ creation de base et des tableaux et les donnée initiale se faire de façon auto
 	(4, 'test2', 'test par Bob', 2)]
 	
 # API
-in terminal in your venv enter:
+dans le terminal dans votre venv enter:
+
 uvicorn main:app -\-reload
 
 ## GET_Requete
